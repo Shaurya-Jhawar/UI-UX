@@ -54,7 +54,7 @@ To order a satisfying meal quickly and easily, with no hidden costs and minimal 
 ## 💡 Design Opportunities
 - Show **final price transparency** (including delivery & taxes) early in the process  
 - Create a **“Compare Prices”** toggle or feature with similar restaurants  
-- Improve **notification clarity** — show real ETA updates (not just “on the way”)  
+- Improve **notification clarity** show real ETA updates (not just “on the way”)  
 - Offer **personalized suggestions** based on past orders  
 - Allow **scheduled deliveries** for predictable mealtimes  
 
